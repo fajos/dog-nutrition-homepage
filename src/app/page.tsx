@@ -1,11 +1,11 @@
 import HeroSection from "../components/HeroSection";
 import NutritionSection from "../components/NutritionSection";
-import GutHealthSection from "../components/GutHealthSection";
 import GuaranteeSection from "../components/GuaranteeSection";
+import GutHealthSection from "../components/GutHealthSection";
 
 export default function Home() {
   return (
-    <main className="flex flex-col space-y-5">
+    <main>
       <HeroSection />
       <div className="space-y-16">
         <GuaranteeSection />

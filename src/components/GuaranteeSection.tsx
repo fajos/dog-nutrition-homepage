@@ -5,7 +5,7 @@ import { ShieldCheck } from "lucide-react";
 
 export default function GuaranteeSection() {
   return (
-    <section className="w-full flex flex-col items-center gap-4 mt-0">
+    <section className="w-full flex flex-col items-center gap-4 mt-4">
       {/* CTA Button */}
       <button className="bg-[#EE6F4B] rounded-md py-3 text-white font-semibold text-base tracking-wide w-full max-w-lg">
         Get your dog's healthy meal today!

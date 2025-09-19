@@ -15,7 +15,7 @@ export default function FeaturesSection() {
           {/* Feature 1 */}
           <div className="flex gap-6 items-start">
             <div className="w-[60px] h-[60px] rounded-full bg-[#DCF9CA] flex items-center justify-center">
-              <img src="/food1.svg" alt="Food Icon" className="w-8 h-8" />
+              <img src="/food.svg" alt="Food Icon" className="w-8 h-8" />
             </div>
             <div className="flex flex-col gap-2 w-full max-w-[286px]">
               <h3 className="text-[19px] font-semibold tracking-[0.5px] text-[#161723]">
@@ -107,14 +107,14 @@ export default function FeaturesSection() {
           {/* Feature 4 */}
           <div className="flex gap-6 items-start">
             <div className="w-[60px] h-[60px] rounded-full bg-[#F7CABD] flex items-center justify-center">
-              <img src="vet.svg" alt="Vet Icon" className="w-8 h-8" />
+              <img src="/vet.svg" alt="Vet Icon" className="w-8 h-8" />
             </div>
             <div className="flex flex-col gap-2 w-full max-w-[286px]">
               <h3 className="text-[19px] font-semibold tracking-[0.5px] text-[#161723]">
                 Vet Approved
               </h3>
               <p className="text-[16px] leading-[150%] text-[#424153]">
-                Backed by experts to ensure your pet’s health and happiness.
+                We raise the bar for dog nutrition, surpassing industry expectations.
               </p>
             </div>
           </div>

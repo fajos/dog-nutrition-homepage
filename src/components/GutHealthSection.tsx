@@ -8,7 +8,7 @@ export default function GutHealthSection() {
         {/* Image */}
         <div className="w-[570px] h-[480px] relative rounded-lg overflow-hidden">
           <Image
-            src="/dogs-eating.gif"
+            src="/dog-eating.gif"
             alt="Dog gut health improvement"
             fill
             className="object-cover"
@@ -48,7 +48,7 @@ export default function GutHealthSection() {
         {/* Image */}
         <div className="w-[570px] h-[480px] relative rounded-lg overflow-hidden">
           <Image
-            src="/prebiotics.jpg"
+            src="/shutterstock_172507235.jpg"
             alt="Prebiotics supporting gut health"
             fill
             className="object-cover"
